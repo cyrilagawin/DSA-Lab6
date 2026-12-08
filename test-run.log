@@ -1,0 +1,171 @@
+=== Student Manager ===
+1) Add student
+2) Find by ID
+3) Update grade
+4) Remove by ID
+5) Display all
+6) Sort by name
+7) Sort by grade (descending)
+8) Visualize list
+0) Exit
+Choose an option: 1
+ID: S01
+Name: Ana
+Grade: 90.0
+Student added.
+
+=== Student Manager ===
+1) Add student
+2) Find by ID
+3) Update grade
+4) Remove by ID
+5) Display all
+6) Sort by name
+7) Sort by grade (descending)
+8) Visualize list
+0) Exit
+Choose an option: 1
+ID: S02
+Name: Ben
+Grade: 85.0
+Student added.
+
+=== Student Manager ===
+1) Add student
+2) Find by ID
+3) Update grade
+4) Remove by ID
+5) Display all
+6) Sort by name
+7) Sort by grade (descending)
+8) Visualize list
+0) Exit
+Choose an option: 1
+ID: S03
+Name: Cara
+Grade: 95
+Student added.
+
+=== Student Manager ===
+1) Add student
+2) Find by ID
+3) Update grade
+4) Remove by ID
+5) Display all
+6) Sort by name
+7) Sort by grade (descending)
+8) Visualize list
+0) Exit
+Choose an option: 1  
+ID: S01
+A student with id S01 already exists.
+
+=== Student Manager ===
+1) Add student
+2) Find by ID
+3) Update grade
+4) Remove by ID
+5) Display all
+6) Sort by name
+7) Sort by grade (descending)
+8) Visualize list
+0) Exit
+Choose an option: 3
+ID: S02
+New grade: 92
+Grade updated.
+
+=== Student Manager ===
+1) Add student
+2) Find by ID
+3) Update grade
+4) Remove by ID
+5) Display all
+6) Sort by name
+7) Sort by grade (descending)
+8) Visualize list
+0) Exit
+Choose an option: 4
+ID: S01
+Student removed.
+
+=== Student Manager ===
+1) Add student
+2) Find by ID
+3) Update grade
+4) Remove by ID
+5) Display all
+6) Sort by name
+7) Sort by grade (descending)
+8) Visualize list
+0) Exit
+Choose an option: 1  
+ID: S04
+Name: Dan
+Grade: 92
+Student added.
+
+=== Student Manager ===
+1) Add student
+2) Find by ID
+3) Update grade
+4) Remove by ID
+5) Display all
+6) Sort by name
+7) Sort by grade (descending)
+8) Visualize list
+0) Exit
+Choose an option: 1
+ID: S05
+Name: Eve
+Grade: 95
+Student added.
+
+=== Student Manager ===
+1) Add student
+2) Find by ID
+3) Update grade
+4) Remove by ID
+5) Display all
+6) Sort by name
+7) Sort by grade (descending)
+8) Visualize list
+0) Exit
+Choose an option: 7
+Sorted by grade (highest first).
+ID     NAME                  GRADE
+S03    Cara                  95.00
+S05    Eve                   95.00
+S02    Ben                   92.00
+S04    Dan                   92.00
+
+=== Student Manager ===
+1) Add student
+2) Find by ID
+3) Update grade
+4) Remove by ID
+5) Display all
+6) Sort by name
+7) Sort by grade (descending)
+8) Visualize list
+0) Exit
+Choose an option: 6
+Sorted by name.
+ID     NAME                  GRADE
+S02    Ben                   92.00
+S03    Cara                  95.00
+S04    Dan                   92.00
+S05    Eve                   95.00
+
+=== Student Manager ===
+1) Add student
+2) Find by ID
+3) Update grade
+4) Remove by ID
+5) Display all
+6) Sort by name
+7) Sort by grade (descending)
+8) Visualize list
+0) Exit
+Choose an option: 0 
+Goodbye.
